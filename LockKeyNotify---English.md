@@ -1,7 +1,7 @@
 # Main function
 * Show state of Capslock and NumsLock in tray。
 # Environment
-* ViusalStdio 2017
+* Viusal Stdio 2017
 ## How it work
 * Use C#'s WinForm tray,hidden form.Use Globe Hook monitoring key，when keydown，read key map,and keep tracking keydown in 4 seconds. 
 * Right Click tray icon, the first means start with system start,this will use regedit. This need administation authority,if don't have this  authority ,the program will open UAC.
