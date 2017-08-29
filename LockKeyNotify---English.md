@@ -1,6 +1,6 @@
 # Main function
-*Show state of Capslock and NumsLock in tray。
-#Environment
+* Show state of Capslock and NumsLock in tray。
+# Environment
 *ViusalStdio 2017
 ## How it work
 * Use C#'s WinForm tray,hidden form.Use Globe Hook monitoring key，when keydown，read key map,and keep tracking keydown in 4 seconds. 
