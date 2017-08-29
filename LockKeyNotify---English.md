@@ -18,5 +18,5 @@
 * If auto start. You need UAC,may UAC will show each time when your enter system.
 * Tray Icon may hidden at first time,just drag out from hidden zone.
 ##Release 
-### V0.9.0
+### V 0.9.0
 * Finish the function.
